@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Embark on an epic journey through our solar system. Explore planets, discover cosmic wonders, and experience the beauty of space.">
+<meta name="keywords" content="space, planets, solar system, astronomy, interactive, journey">
+<meta name="author" content="Space Journey Team">
+<title>Journey Through Space</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+
+<body>
+
+<div id="loading-screen">
+    <div class="loading-content">
+        <div class="loading-rocket">🚀</div>
+        <h2>Launching Space Journey...</h2>
+        <div class="loading-bar">
+            <div class="loading-progress" id="loading-progress"></div>
+        </div>
+        <p>Preparing for cosmic exploration</p>
+    </div>
+</div>
+
+<div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+</div>
+
+<div class="spaceship" id="spaceship">🚀</div>
+
+<div id="fun-fact" class="fun-fact">
+    <div class="fun-fact-content">
+        <span class="fun-fact-close" onclick="closeFunFact()">&times;</span>
+        <h3>🌟 Did You Know?</h3>
+        <p id="fun-fact-text"></p>
+    </div>
+</div>
+
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+        <h1 class="nav-title">Space Journey</h1>
+        <div class="nav-controls">
+            <button id="music-toggle" class="control-btn" aria-label="Toggle background music">🎵</button>
+            <button id="particles-toggle" class="control-btn" aria-label="Toggle particle effects">✨</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#earth">Earth</a></li>
+            <li><a href="#moon">Moon</a></li>
+            <li><a href="#mars">Mars</a></li>
+            <li><a href="#jupiter">Jupiter</a></li>
+            <li><a href="#saturn">Saturn</a></li>
+            <li><a href="#future">Future</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header id="hero" class="hero">
+<h1>Journey Through Space</h1>
+<p class="hero-subtitle">Embark on an Epic Cosmic Adventure</p>
+<p class="hero-description">From our fragile blue world to the infinite mysteries of the cosmos, discover the wonders that await beyond our atmosphere. Each planet tells a story of creation, exploration, and destiny.</p>
+<div class="scroll-indicator">
+    <span>Begin Your Stellar Voyage</span>
+    <div class="arrow"></div>
+</div>
+</header>
+
+<section id="earth" class="section">
+<h2>Earth: Our Blue Oasis</h2>
+<p>Begin your cosmic odyssey on the vibrant blue marble we call home. Earth, the cradle of humanity, teems with life, oceans, and endless possibilities for exploration.</p>
+<p>With its protective atmosphere and diverse ecosystems, Earth has nurtured countless species for billions of years. Yet, as we look to the stars, we carry the responsibility to preserve this precious world.</p>
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa" alt="Earth - Our home planet with blue oceans and green continents" onclick="openModal('earth')" class="earth" loading="lazy">
+<div id="earth-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('earth')">&times;</span>
+        <h2>Earth Details</h2>
+        <p>Earth is the third planet from the Sun and the only astronomical object known to harbor life. It has a diverse biosphere with oceans, atmosphere, and complex ecosystems.</p>
+    </div>
+</div>
+</section>
+
+<section id="moon" class="section">
+<h2>Moon: Humanity's First Frontier</h2>
+<p>Venture to our silent celestial companion, where giant leaps marked the dawn of interplanetary exploration. The Moon's cratered surface holds secrets of cosmic bombardment.</p>
+<p>As Earth's closest neighbor, the Moon has been both witness and participant in our species' greatest achievements. Its barren beauty reminds us that exploration requires courage and innovation.</p>
+<img src="https://images.unsplash.com/photo-1522030299830-16b8d3d049fe" alt="Moon - Earth's natural satellite with craters and plains" onclick="openModal('moon')" class="moon" loading="lazy">
+<div id="moon-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('moon')">&times;</span>
+        <h2>Moon Details</h2>
+        <p>The Moon is Earth's only natural satellite, orbiting at an average distance of about 384,400 km. It has a diameter of 3,474 km and is the fifth-largest moon in the Solar System.</p>
+        <p>The Apollo 11 mission in 1969, led by NASA, achieved the first human moon landing. Astronauts Neil Armstrong and Buzz Aldrin walked on the lunar surface, while Michael Collins orbited in the command module.</p>
+        <p>The Moon's surface is covered in craters, maria (dark basaltic plains), and highlands. It has no atmosphere, extreme temperature variations, and is thought to have formed from debris after a giant impact between Earth and a Mars-sized body.</p>
+        <p>Future plans include establishing lunar bases and using the Moon as a stepping stone for Mars exploration.</p>
+    </div>
+</div>
+</section>
+
+<section id="mars" class="section">
+<h2>Mars: The Red Planet Awaits</h2>
+<p>Journey to the rusty red world, where rovers roam ancient riverbeds and towering volcanoes pierce the thin atmosphere. Could this be humanity's next home?</p>
+<p>Mars whispers tales of a watery past and potential for future habitation. Its extreme conditions test the limits of our technology and resolve in the quest for multi-planetary civilization.</p>
+<img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031" alt="Mars - The red planet with polar ice caps" onclick="openModal('mars')" class="mars" loading="lazy">
+<div id="mars-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('mars')">&times;</span>
+        <h2>Mars Details</h2>
+        <p>Mars is known as the Red Planet due to iron oxide on its surface. Rovers like Curiosity and Perseverance are exploring its terrain for past or present life.</p>
+    </div>
+</div>
+</section>
+
+<section id="jupiter" class="section">
+<h2>Jupiter: The Gas Giant Guardian</h2>
+<p>Behold the king of planets, a swirling vortex of storms and mysteries. Jupiter's immense gravity shields us from cosmic threats while its moons dance in eternal ballet.</p>
+<p>This colossal world, larger than all other planets combined, serves as both protector and laboratory. Its turbulent atmosphere and icy moons hold clues to the formation of our solar system.</p>
+<img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4" alt="Jupiter - The largest planet with the Great Red Spot" onclick="openModal('jupiter')" class="jupiter" loading="lazy">
+<div id="jupiter-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('jupiter')">&times;</span>
+        <h2>Jupiter Details</h2>
+        <p>Jupiter is the fifth planet from the Sun and the largest in the Solar System. It's a gas giant with a diameter of about 143,000 km, more than 11 times Earth's diameter.</p>
+        <p>Famous for its Great Red Spot, a massive storm larger than Earth, Jupiter has at least 95 moons, including the four largest: Io, Europa, Ganymede, and Callisto.</p>
+        <p>Jupiter acts as a cosmic vacuum cleaner, protecting inner planets from asteroids and comets with its strong gravitational pull.</p>
+        <p>The Juno spacecraft has been orbiting Jupiter since 2016, providing detailed images and data about the planet's atmosphere and magnetic field.</p>
+    </div>
+</div>
+</section>
+
+<section id="saturn" class="section">
+<h2>Saturn: The Ringed Wonder</h2>
+<p>Marvel at the jewel of the solar system, adorned with ethereal rings of ice and rock. Saturn's majestic beauty hides turbulent atmospheres and moon-sized secrets.</p>
+<p>Its spectacular ring system, composed of countless icy particles, creates a cosmic masterpiece. Beneath this beauty lies a world of complex weather patterns and enigmatic moons like Titan.</p>
+<img src="https://images.unsplash.com/photo-1614732414444-096e5f1122d5" alt="Saturn - The ringed planet with stunning ring system" onclick="openModal('saturn')" class="saturn" loading="lazy">
+<div id="saturn-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('saturn')">&times;</span>
+        <h2>Saturn Details</h2>
+        <p>Saturn is the sixth planet from the Sun and the second-largest in the Solar System. It's known for its prominent ring system, made mostly of ice and rock particles.</p>
+        <p>The rings are divided into thousands of individual ringlets, and Saturn has at least 146 known moons, with Titan being the largest and having a thick atmosphere.</p>
+        <p>Saturn is a gas giant composed mostly of hydrogen and helium, with a low density that would allow it to float in water.</p>
+        <p>The Cassini spacecraft orbited Saturn from 2004 to 2017, providing unprecedented views of the rings and moons, including the discovery of geysers on Enceladus.</p>
+    </div>
+</div>
+</section>
+
+<section id="future" class="section">
+<h2>Future: Beyond the Stars</h2>
+<p>Gaze into tomorrow's cosmos, where humanity's destiny unfolds. From lunar bases to interstellar voyages, the final frontier beckons with infinite possibilities.</p>
+<p>The next chapter of human exploration promises breakthroughs in propulsion, life support, and sustainable habitation. Our journey among the stars has only just begun.</p>
+<img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564" alt="Future space exploration - Mars colonies and beyond" onclick="openModal('future')" loading="lazy">
+<div id="future-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('future')">&times;</span>
+        <h2>Future of Space</h2>
+        <p>The future holds exciting possibilities like sustainable Mars colonies, asteroid mining, and commercial space tourism with companies like SpaceX and Blue Origin.</p>
+    </div>
+</div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Space Journey. Explore the cosmos!</p>
+        <div class="social-share">
+            <span>Share this journey:</span>
+            <button onclick="shareOnTwitter()" class="share-btn">🐦 Twitter</button>
+            <button onclick="shareOnFacebook()" class="share-btn">📘 Facebook</button>
+            <button onclick="shareOnLinkedIn()" class="share-btn">💼 LinkedIn</button>
+        </div>
+    </div>
+    <audio id="bg-music" loop preload="none">
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
